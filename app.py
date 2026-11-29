@@ -392,3 +392,4 @@ st.download_button(
     file_name=f"rapport_cardio_patient_{age}ans_{sex}.txt",
     mime="text/plain"
 )
+#ajouté une fonction de dev2
