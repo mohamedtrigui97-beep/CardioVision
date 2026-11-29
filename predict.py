@@ -11,7 +11,7 @@ from sklearn.preprocessing import StandardScaler, OneHotEncoder
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.compose import ColumnTransformer
-
+# ajouté une fonction dev2
 # ─────────────────────────────────────────────
 #  Couleurs terminal
 # ─────────────────────────────────────────────
