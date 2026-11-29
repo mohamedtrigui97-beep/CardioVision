@@ -43,3 +43,5 @@ else:
         print("  APERCU (5 premières lignes)")
         print("=" * 55)
         print(df.head().to_string())
+#ajouté une fonction de dev 2
+# ajouté une fonction dev2
